@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cervexería Eureka — 3 propostas de web</title>
+  <meta name="description" content="Tres versións da proposta de web para a Cervexería Eureka (A Estrada).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#0f120e; --cream:#f5f0e5; --gold:#e2ae56; --green:#45b878; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--ink); color:var(--cream); font-family:'Manrope',system-ui,sans-serif; padding:clamp(24px,5vw,60px); }
+    .wrap { max-width:1000px; margin:0 auto; }
+    .brand { width:140px; margin-bottom:28px; }
+    h1 { font-family:'Fraunces',Georgia,serif; font-size:clamp(2.2rem,6vw,4rem); line-height:1.05; margin:0 0 14px; }
+    h1 em { color:var(--gold); font-style:italic; font-weight:600; }
+    .lead { color:#c4cabd; max-width:60ch; font-size:1.05rem; line-height:1.7; margin:0 0 40px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
+    .card { display:flex; flex-direction:column; justify-content:space-between; min-height:260px; padding:26px; border:1px solid rgba(255,255,255,.16); border-radius:14px; background:#171c16; transition:transform .3s, border-color .3s; }
+    .card:hover { transform:translateY(-5px); border-color:var(--gold); }
+    .card .tag { font-size:.72rem; font-weight:800; letter-spacing:.2em; text-transform:uppercase; color:var(--green); }
+    .card h2 { font-family:'Fraunces',Georgia,serif; font-size:1.7rem; margin:12px 0 10px; }
+    .card p { color:#b6bdb0; font-size:.9rem; line-height:1.6; margin:0 0 24px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 20px; border-radius:999px; background:var(--gold); color:var(--ink); font-weight:800; font-size:.9rem; text-decoration:none; }
+    .btn--ghost { background:transparent; color:var(--cream); border:1px solid rgba(255,255,255,.35); }
+    .footer { margin-top:44px; padding-top:22px; border-top:1px solid rgba(255,255,255,.14); display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; font-size:.84rem; color:#9aa296; }
+    .footer a { color:var(--gold); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="brand" src="dinamica-con-paseo/assets/cervexeria-eureka.png" alt="Cervexería Eureka">
+    <h1>Tres formas de <em>entrar no Eureka</em></h1>
+    <p class="lead">Propostas de web para a Cervexería Eureka (A Estrada). Escolle unha e ábrea no móbil: carta completa, zonas con foto real e reservas por WhatsApp en todas elas.</p>
+
+    <div class="grid">
+      <article class="card">
+        <div>
+          <span class="tag">01 · Recomendada</span>
+          <h2>Dinámica con paseo</h2>
+          <p>Paseo a pantalla completa polo local e por EurekaPark: a cámara móvese ao deslizar, sen zoom e sen difuminados.</p>
+        </div>
+        <a class="btn" href="dinamica-con-paseo/index.html">Abrir versión 1 ↗</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="tag">02 · Equilibrada</span>
+          <h2>Dinámica sen paseo</h2>
+          <p>Movemento moderno ao facer scroll, pero sen os paseos: EurekaPark preséntase como sección con galería.</p>
+        </div>
+        <a class="btn" href="dinamica-sin-paseo/index.html">Abrir versión 2 ↗</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="tag">03 · Clásica</span>
+          <h2>Estática</h2>
+          <p>Sen animacións nin movemento: todo visible ao instante, rápida e sinxela, coa mesma carta e reservas.</p>
+        </div>
+        <a class="btn" href="estatica/index.html">Abrir versión 3 ↗</a>
+      </article>
+    </div>
+
+    <div class="footer">
+      <span>Cervexería Eureka · Avenida de Benito Vigo nº 10 · 36680 A Estrada</span>
+      <span>Web oficial actual: <a href="https://www.cervexeriaeureka.com/" target="_blank" rel="noopener">cervexeriaeureka.com ↗</a></span>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cervexería Eureka | A Estrada — Cervexa, comida caseira e EurekaPark</title>
+  <meta name="description" content="Cervexería Eureka en A Estrada desde 2002: cervexas de especialidade, tapas gratuítas, comida caseira, EurekaPark para os pequenos e reservas de mesa. Avenida de Benito Vigo nº 10.">
+  <meta name="theme-color" content="#10130f">
+  <meta property="og:title" content="Cervexería Eureka | A Estrada">
+  <meta property="og:description" content="O mellor sitio para tomar unha boa cervexa en A Estrada. Comida caseira, tapas e EurekaPark.">
+  <meta property="og:image" content="assets/eureka-slider4.jpg">
+  <link rel="icon" href="assets/cervexeria-eureka.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar ao contido</a>
+
+  <!-- NAVEGACIÓN -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#inicio" aria-label="Cervexería Eureka">
+      <img src="assets/cervexeria-eureka.png" alt="Cervexería Eureka" width="150" height="62">
+    </a>
+    <nav class="nav__links" aria-label="Navegación principal">
+      <a href="#a-cervexaria">A cervexaría</a>
+      <a href="#a-carta">A carta</a>
+      <a href="#eurekapark">EurekaPark</a>
+      <a href="#reservas">Reservas</a>
+      <a href="#onde-estamos">Onde estamos</a>
+    </nav>
+    <a class="btn btn--small nav__cta" href="#reservas">Reservar mesa <span aria-hidden="true">↗</span></a>
+    <button class="nav__toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span>
+    </button>
+  </header>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#a-cervexaria">A cervexaría</a>
+    <a href="#a-carta">A carta</a>
+    <a href="#eurekapark">EurekaPark</a>
+    <a href="#reservas">Reservas</a>
+    <a href="#onde-estamos">Onde estamos</a>
+    <a class="btn" href="#reservas">Reservar mesa ↗</a>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-label="Presentación">
+      <div class="hero__media" data-parallax="0.28">
+        <img src="assets/eureka-slider4.jpg" alt="Interior da Cervexería Eureka co letreiro luminoso" fetchpriority="high">
+      </div>
+      <div class="hero__veil"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">A Estrada · Desde 2002</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Unha boa cervexa</span></span>
+          <span class="line"><span>calla mellor</span></span>
+          <span class="line"><span>con boa compaña<em>.</em></span></span>
+        </h1>
+        <p class="hero__sub reveal" data-delay="1">Cervexas de especialidade, comida caseira e un sitio para todos — incluídos os máis pequenos.</p>
+        <div class="hero__actions reveal" data-delay="2">
+          <a class="btn btn--gold" href="#reservas">Reservar mesa <span aria-hidden="true">↗</span></a>
+          <a class="btn btn--ghost" href="#a-carta">Ver a carta</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#a-cervexaria" aria-label="Desliza para coñecer a cervexaría">
+        <span>Desliza</span><i aria-hidden="true"></i>
+      </a>
+      <div class="hero__progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Cervexa fría</span><b>✦</b><span>Tapas gratuítas</span><b>✦</b><span>Comida caseira</span><b>✦</b><span>EurekaPark</span><b>✦</b><span>A Estrada desde 2002</span><b>✦</b>
+        <span>Cervexa fría</span><b>✦</b><span>Tapas gratuítas</span><b>✦</b><span>Comida caseira</span><b>✦</b><span>EurekaPark</span><b>✦</b><span>A Estrada desde 2002</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- A CERVEXARÍA (sticky + scroll) -->
+    <section class="story" id="a-cervexaria">
+      <div class="story__sticky">
+        <p class="kicker reveal">01 / A casa</p>
+        <h2 class="display reveal">Máis que un bar,<br><em>un punto de encontro</em></h2>
+        <p class="lead reveal">Dende 2002 servimos cervexa fría, racións contundentes e comida cociñada día a día con produtos de proximidade. Aquí todos teñen sitio: amigos, familias e tamén os cativos.</p>
+        <div class="story__facts reveal">
+          <div><strong>2002</strong><span>Abrimos en A Estrada</span></div>
+          <div><strong>100</strong><span>Comensais nas nosas 16 mesas</span></div>
+          <div><strong>7 días</strong><span>Abertos de luns a domingo</span></div>
+        </div>
+      </div>
+      <div class="story__stack">
+        <figure class="story__card reveal" data-tilt>
+          <img src="assets/acerca-de-eureka-2.jpg" alt="Ambiente da Cervexería Eureka" loading="lazy">
+          <figcaption>Un local amplio e acolledor no corazón de A Estrada</figcaption>
+        </figure>
+        <figure class="story__card story__card--offset reveal" data-tilt>
+          <img src="assets/tapa-ourella.jpg" alt="Ración de ourella con pataca cocida" loading="lazy">
+          <figcaption>Tapa gratuíta con cada consumición e racións para compartir</figcaption>
+        </figure>
+        <figure class="story__card reveal" data-tilt>
+          <img src="assets/eureka-entretenimiento-16-scaled.jpg" alt="Instalacións da Cervexería Eureka" loading="lazy">
+          <figcaption>Comidas por encargo, celebracións e comida para levar</figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+    <!-- SABORES (scroll horizontal / sticky) -->
+    <section class="signature" id="sabores">
+      <div class="signature__pin">
+        <div class="signature__intro">
+          <p class="kicker">02 / Os nosos clásicos</p>
+          <h2 class="display">Sabores que<br><em>fan volver</em></h2>
+          <div class="signature__meter" aria-hidden="true"><span id="signatureMeter"></span></div>
+        </div>
+        <div class="signature__slides" id="signatureSlides">
+          <article class="sig-card is-active">
+            <img src="assets/hamburguesa-eureka.png" alt="Hamburguesa de tenreira galega Eureka" loading="lazy">
+            <div>
+              <p class="sig-card__tag">A nosa bandeira</p>
+              <h3>Hamburguesa de Tenreira Galega</h3>
+              <p>Tenreira galega, pan de leña e todos os extras. Tamén en versión completa, con ovo ou de polo.</p>
+              <span class="price">7,30 €</span>
+            </div>
+          </article>
+          <article class="sig-card">
+            <img src="assets/polbo-a-feira-con-cachelos.webp" alt="Polbo á feira con cachelos" loading="lazy">
+            <div>
+              <p class="sig-card__tag">Do mar</p>
+              <h3>Polbo á feira con cachelos</h3>
+              <p>Clásico galego feito con polbo e patacas, ademais de paellas por encargo e racións de marisco.</p>
+              <span class="price">15,50 €</span>
+            </div>
+          </article>
+          <article class="sig-card">
+            <img src="assets/tortilla-francesa.jpg" alt="Tortilla francesa" loading="lazy">
+            <div>
+              <p class="sig-card__tag">Para calquera hora</p>
+              <h3>Tortillas e almorzos</h3>
+              <p>Desde as 07:00: café con leite dobre, tortilla trufada, tostas e chocolates para empezar o día.</p>
+              <span class="price">desde 6,00 €</span>
+            </div>
+          </article>
+          <article class="sig-card">
+            <img src="assets/pizza-carbonara.jpeg" alt="Pizza carbonara" loading="lazy">
+            <div>
+              <p class="sig-card__tag">Para compartir</p>
+              <h3>Pizzas e racións</h3>
+              <p>De xamón e queixo, carbonara, catro queixos ou caprichosa; acompañadas dunha cervexa ben fría.</p>
+              <span class="price">desde 15,00 €</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- A CARTA -->
+    <section class="menu" id="a-carta">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">03 / A carta</p>
+          <h2 class="display">Escolle o que<br><em>che apetece</em></h2>
+          <p class="lead">Precios reais da nosa carta. Temos racións para levar (+1,00 €), comida para levar e menús por encargo para celebracións.</p>
+        </div>
+
+        <div class="menu__tabs reveal" role="tablist" aria-label="Categorías da carta">
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="picar">Para picar</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="pratos">Pratos e racións</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="bocadillos">Bocadillos e burgers</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="pizzas">Pizzas</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="almorzos">Almorzos e cafés</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="postres">Postres</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="bebidas">Cervexas e viños</button>
+        </div>
+
+        <div class="menu__panels"><div class="menu__panels">
+          <div class="menu__panel is-active" data-panel="picar" role="tabpanel">
+            <div class="menu__grid">
+              <div class="dish"><div><h3>Torreznos</h3><small>Raci&#243;ns para levar +1,00 €</small></div><span>6,00 €</span></div>
+              <div class="dish"><div><h3>Polbo &#225; feira con cachelos</h3><small>Contido: polbo, patacas</small></div><span>15,50 €</span></div>
+              <div class="dish"><div><h3>T&#225;boa de embutidos</h3></div><span>19,50 €</span></div>
+              <div class="dish"><div><h3>Pementos de Padr&#243;n</h3><small>Para levar +1,00 €; +0,50 € por cada un</small></div><span>8,50 €</span></div>
+              <div class="dish"><div><h3>Empanadillas de at&#250;n</h3></div><span>6,00 €</span></div>
+              <div class="dish"><div><h3>Croquetas</h3></div><span>6,00 €</span></div>
+              <div class="dish"><div><h3>T&#225;boa de queixos</h3></div><span>14,50 €</span></div>
+              <div class="dish"><div><h3>Patacas &#243; allo</h3><small>Raci&#243;ns para levar +1,00 €</small></div><span>4,40 €</span></div>
+              <div class="dish"><div><h3>Patacas bravas</h3><small>Raci&#243;ns para levar +1,00 €</small></div><span>4,40 €</span></div>
+              <div class="dish"><div><h3>Paella de chocos (por encargo)</h3></div><span>22,00 €</span></div>
+              <div class="dish"><div><h3>Paella de carne (por encargo)</h3></div><span>20,00 €</span></div>
+              <div class="dish"><div><h3>Paella de mariscos (por encargo)</h3></div><span>22,00 €</span></div>
+              <div class="dish"><div><h3>Langostinos</h3></div><span>10,00 €</span></div>
+              <div class="dish"><div><h3>Xoubi&#241;as con pataca cocida</h3></div><span>7,50 €</span></div>
+              <div class="dish"><div><h3>Anchoas de Santo&#241;a</h3></div><span>10,00 €</span></div>
+              <div class="dish"><div><h3>Chipir&#243;ns fritidos con patacas fritas</h3></div><span>10,00 €</span></div>
+              <div class="dish"><div><h3>Chipir&#243;ns &#225; prancha con pataca cocida</h3></div><span>11,00 €</span></div>
+              <div class="dish"><div><h3>Zamburi&#241;as &#243; grat&#233;n ou a prancha</h3></div><span>16,00 €</span></div>
+              <div class="dish"><div><h3>Gambas &#243; allo</h3></div><span>10,00 €</span></div>
+              <div class="dish"><div><h3>Boquer&#243;ns</h3></div><span>8,00 €</span></div>
+              <div class="dish"><div><h3>Milanesa de polo con patacas ou arroz</h3></div><span>9,00 €</span></div>
+              <div class="dish"><div><h3>Ali&#241;as de polo</h3></div><span>9,00 €</span></div>
+              <div class="dish"><div><h3>Musli&#241;os de polo</h3></div><span>9,00 €</span></div>
+              <div class="dish"><div><h3>Peituga &#225; prancha con arroz ou patacas</h3></div><span>9,00 €</span></div>
+            </div>
+          </div>
+          <div class="menu__panel" data-panel="pratos" role="tabpanel" hidden>
+            <div class="menu__grid">
+              <div class="dish"><div><h3>Segredo de porco</h3></div><span>10,00 €</span></div>
+              <div class="dish"><div><h3>Raxo &#243; allo</h3></div><span>9,00 €</span></div>
+              <div class="dish"><div><h3>Pinchos morunos</h3></div><span>10,00 €</span></div>
+              <div class="dish"><div><h3>Xam&#243;n asado</h3><small>Raci&#243;ns para levar +1,00 €</small></div><span>9,00 €</span></div>
+              <div class="dish"><div><h3>Chourizos &#243; vi&#241;o</h3></div><span>6,50 €</span></div>
+              <div class="dish"><div><h3>Ourella con pataca cocida</h3><small>Raci&#243;ns para levar +1,00 €</small></div><span>7,50 €</span></div>
+              <div class="dish"><div><h3>Zorza con patacas</h3></div><span>7,50 €</span></div>
+              <div class="dish"><div><h3>Tortilla trufada con parmesano</h3></div><span>12,00 €</span></div>
+              <div class="dish"><div><h3>Tortilla con champi&#241;&#243;ns</h3></div><span>11,00 €</span></div>
+              <div class="dish"><div><h3>Tortilla francesa</h3></div><span>7,50 €</span></div>
+              <div class="dish"><div><h3>Tortilla con xam&#243;n serrano</h3></div><span>11,00 €</span></div>
+              <div class="dish"><div><h3>Tortilla con queixo e xam&#243;n york</h3></div><span>11,00 €</span></div>
+              <div class="dish"><div><h3>Tortilla con chourizo</h3></div><span>11,00 €</span></div>
+              <div class="dish"><div><h3>Tortilla espa&#241;ola</h3></div><span>10,00 €</span></div>
+              <div class="dish"><div><h3>Tosta de bacallau</h3></div><span>7,00 €</span></div>
+              <div class="dish"><div><h3>Tosta de xam&#243;n</h3></div><span>7,00 €</span></div>
+              <div class="dish"><div><h3>Tosta de cherry</h3></div><span>6,00 €</span></div>
+              <div class="dish"><div><h3>Tosta de chicharr&#243;ns</h3></div><span>7,00 €</span></div>
+              <div class="dish"><div><h3>Ensalada de pasta / campera / at&#250;n e arroz / garavanzos</h3></div><span>8,80 €</span></div>
+              <div class="dish"><div><h3>Ensalada tropical / primaveira / queixo de cabra e noces</h3></div><span>8,80 €</span></div>
+              <div class="dish"><div><h3>Ensalada normal</h3><small>Leituga, tomate e cebola</small></div><span>5,80 €</span></div>
+              <div class="dish"><div><h3>Ensalada mixta</h3></div><span>7,80 €</span></div>
+              <div class="dish"><div><h3>N&#186;1 – Libritos de raxo recheos de xam&#243;n york e queixo con patacas</h3><small>Pratos combinados</small></div><span>8,50 €</span></div>
+              <div class="dish"><div><h3>N&#186;2 – Revolto de gambas e champi&#241;&#243;ns</h3><small>Pratos combinados</small></div><span>8,50 €</span></div>
+              <div class="dish"><div><h3>N&#186;3 – Brochetas de pavo con pementos</h3><small>Pratos combinados</small></div><span>8,50 €</span></div>
+              <div class="dish"><div><h3>N&#186;4 – Milanesa de tenreira con patacas ou arroz</h3><small>Pratos combinados</small></div><span>9,50 €</span></div>
+              <div class="dish"><div><h3>N&#186;5 – Cachopo con patacas</h3><small>Pratos combinados</small></div><span>14,50 €</span></div>
+              <div class="dish"><div><h3>N&#186;6 – Croca con patacas e ensalada</h3><small>Pratos combinados</small></div><span>14,50 €</span></div>
+              <div class="dish"><div><h3>N&#186;7 – Croca con champi&#241;&#243;ns &#225; prancha</h3><small>Pratos combinados</small></div><span>15,50 €</span></div>
+              <div class="dish"><div><h3>N&#186;8 – Churrasco de tenreira</h3><small>Pratos combinados</small></div><span>15,50 €</span></div>
+              <div class="dish"><div><h3>N&#186;9 – Ovos fritos con patacas</h3><small>Pratos combinados</small></div><span>7,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;10 – Ovos fritos con patacas e chourizos</h3><small>Pratos combinados</small></div><span>8,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;11 – Ovos con patacas e salchichas</h3><small>Pratos combinados</small></div><span>8,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;12 – Ovos con patacas e burguer</h3><small>Pratos combinados</small></div><span>8,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;13 – Ovos con patacas e xam&#243;n serrano</h3><small>Pratos combinados</small></div><span>8,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;14 – Ovos con patacas e lomo/panceta</h3><small>Pratos combinados</small></div><span>8,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;15 – Ovos rotos con chistorra</h3><small>Pratos combinados</small></div><span>8,00 €</span></div>
+            </div>
+          </div>
+          <div class="menu__panel" data-panel="bocadillos" role="tabpanel" hidden>
+            <div class="menu__grid">
+              <div class="dish"><div><h3>Hamburguesa de tenreira galega</h3></div><span>7,30 €</span></div>
+              <div class="dish"><div><h3>Hamburguesa especial</h3></div><span>7,30 €</span></div>
+              <div class="dish"><div><h3>Hamburguesa de polo completa con ovo</h3></div><span>6,80 €</span></div>
+              <div class="dish"><div><h3>Hamburguesa de polo completa</h3></div><span>6,30 €</span></div>
+              <div class="dish"><div><h3>Hamburguesa de polo con queixo</h3></div><span>5,30 €</span></div>
+              <div class="dish"><div><h3>Hamburguesa completa</h3></div><span>5,30 €</span></div>
+              <div class="dish"><div><h3>Hamburguesa simple</h3></div><span>4,80 €</span></div>
+              <div class="dish"><div><h3>Bocadillo de pepito de tenreira completo</h3></div><span>5,80 €</span></div>
+              <div class="dish"><div><h3>Bocadillo de peituga de polo completo</h3></div><span>5,80 €</span></div>
+              <div class="dish"><div><h3>Bocadillo de calamares</h3></div><span>5,80 €</span></div>
+              <div class="dish"><div><h3>Bocadillo de xam&#243;n asado</h3></div><span>5,80 €</span></div>
+              <div class="dish"><div><h3>Bocadillo trif&#225;sico vexetal</h3></div><span>5,80 €</span></div>
+              <div class="dish"><div><h3>Bocadillo de panceta e lomo</h3></div><span>5,30 €</span></div>
+              <div class="dish"><div><h3>Bocadillo de peituga con bacon e queixo</h3></div><span>5,60 €</span></div>
+              <div class="dish"><div><h3>Bocadillo de pepito de tenreira</h3></div><span>5,60 €</span></div>
+              <div class="dish"><div><h3>Bocadillo xam&#243;n serrano</h3></div><span>5,60 €</span></div>
+              <div class="dish"><div><h3>Bocadillo trif&#225;sico</h3></div><span>5,60 €</span></div>
+              <div class="dish"><div><h3>Bocadillo de panceta e queixo</h3></div><span>5,30 €</span></div>
+              <div class="dish"><div><h3>Canci&#241;o quente vexetal</h3></div><span>5,80 €</span></div>
+              <div class="dish"><div><h3>Canci&#241;o quente con queixo e panceta</h3></div><span>5,30 €</span></div>
+              <div class="dish"><div><h3>Canci&#241;o quente con queixo</h3></div><span>4,80 €</span></div>
+              <div class="dish"><div><h3>Canci&#241;o quente</h3></div><span>4,30 €</span></div>
+              <div class="dish"><div><h3>Super vexetal</h3><small>Sandwich</small></div><span>6,30 €</span></div>
+              <div class="dish"><div><h3>Vexetal con peituga de polo</h3><small>Sandwich</small></div><span>6,30 €</span></div>
+              <div class="dish"><div><h3>Mixto con ovo</h3><small>Sandwich</small></div><span>5,30 €</span></div>
+              <div class="dish"><div><h3>Vexetal</h3><small>Sandwich</small></div><span>5,30 €</span></div>
+              <div class="dish"><div><h3>Mixto</h3><small>Sandwich</small></div><span>4,80 €</span></div>
+            </div>
+          </div>
+          <div class="menu__panel" data-panel="pizzas" role="tabpanel" hidden>
+            <div class="menu__grid">
+              <div class="dish"><div><h3>N&#186;1 – Pizza de xam&#243;n e queixo</h3></div><span>15,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;8 – Pizza carbonara</h3></div><span>15,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;9 – Pizza catro queixos</h3></div><span>15,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;10 – Pizza de espinacas</h3></div><span>15,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;2 – Pizza de bacon</h3></div><span>19,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;3 – Pizza especial</h3></div><span>19,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;4 – Pizza vexetariana</h3></div><span>19,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;5 – Pizza caprichosa</h3></div><span>19,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;6 – Pizza tropical</h3></div><span>19,00 €</span></div>
+              <div class="dish"><div><h3>N&#186;7 – Pizza de ovos rotos con zorza</h3></div><span>19,00 €</span></div>
+            </div>
+          </div>
+          <div class="menu__panel" data-panel="almorzos" role="tabpanel" hidden>
+            <div class="menu__grid">
+              <div class="dish"><div><h3>Caf&#233; con leite dobre (croissant ou tostada)</h3><small>Almorzo</small></div><span>6,00 €</span></div>
+              <div class="dish"><div><h3>Caf&#233; bomb&#243;n</h3><small>Caf&#233; con leite condensada</small></div><span>2,60 €</span></div>
+              <div class="dish"><div><h3>Caf&#233; capuchi&#241;o</h3></div><span>2,30 €</span></div>
+              <div class="dish"><div><h3>Caf&#233; capuchi&#241;o con nata</h3></div><span>2,60 €</span></div>
+              <div class="dish"><div><h3>Caf&#233; caralli&#241;o</h3></div><span>2,70 €</span></div>
+              <div class="dish"><div><h3>Caf&#233; caralli&#241;o con nata</h3></div><span>3,10 €</span></div>
+              <div class="dish"><div><h3>Caf&#233; vien&#233;s</h3><small>Caf&#233; e nata</small></div><span>2,60 €</span></div>
+              <div class="dish"><div><h3>Caf&#233; branco e negro</h3><small>Caf&#233; e xeado</small></div><span>3,10 €</span></div>
+              <div class="dish"><div><h3>Caf&#233; ruso / cubano / escoc&#233;s / borrajito / cubabella</h3><small>Combinados quentes</small></div><span>4,60 €</span></div>
+              <div class="dish"><div><h3>Caf&#233; maracaibo / caribe&#241;o / xamaicano / irland&#233;s</h3><small>Combinados quentes</small></div><span>4,60 €</span></div>
+              <div class="dish"><div><h3>C&#243;ctel espresso / brul&#233; xeado / batido goloso</h3><small>Combinados fr&#237;os</small></div><span>3,50 €</span></div>
+              <div class="dish"><div><h3>Batido de caf&#233; e vainilla / caf&#233; frapp&#233; / frapp&#233; moka</h3><small>Combinados fr&#237;os</small></div><span>3,50 €</span></div>
+              <div class="dish"><div><h3>Chocolates (pl&#225;tano, toffe, laranxa, light, avel&#225;s, branco, menta, giandua, extra, noir)</h3></div><span>3,20 €</span></div>
+              <div class="dish"><div><h3>T&#233;s e infusi&#243;ns</h3></div><span>2,00 €</span></div>
+            </div>
+          </div>
+          <div class="menu__panel" data-panel="postres" role="tabpanel" hidden>
+            <div class="menu__grid">
+              <div class="dish"><div><h3>Natillas</h3></div><span>4,00 €</span></div>
+              <div class="dish"><div><h3>Tiramis&#250;</h3></div><span>4,50 €</span></div>
+              <div class="dish"><div><h3>Tarta da avoa</h3></div><span>4,50 €</span></div>
+              <div class="dish"><div><h3>Tarta de whisky</h3></div><span>4,50 €</span></div>
+              <div class="dish"><div><h3>Tarta de queixo</h3></div><span>4,50 €</span></div>
+              <div class="dish"><div><h3>Tarta xeada</h3></div><span>4,00 €</span></div>
+              <div class="dish"><div><h3>Queixo con membrillo</h3></div><span>4,00 €</span></div>
+              <div class="dish"><div><h3>Granizados (pi&#241;a colada, mojito, froitos do bosque, fresa, mel&#243;n, cola)</h3></div><span>2,50 €</span></div>
+              <div class="dish"><div><h3>Banana Split / Copa Levante</h3><small>Copas de xeado</small></div><span>4,50 €</span></div>
+              <div class="dish"><div><h3>Copa N&#225;poles / Cheescake / Dream / Pistacho / Nevada / Tricolor</h3><small>Copas de xeado</small></div><span>4,60 €</span></div>
+              <div class="dish"><div><h3>Copa Canarias / Venecia / Eureka / Bah&#237;a / Ibiza / Suprema de Amorodos</h3><small>Copas de xeado</small></div><span>4,60 €</span></div>
+              <div class="dish"><div><h3>Batidos</h3></div><span>3,00 €</span></div>
+              <div class="dish"><div><h3>Cucuruchos</h3></div><span>2,50 €</span></div>
+              <div class="dish"><div><h3>Batidos de xeado Banana Split / Eureka</h3></div><span>3,50 €</span></div>
+            </div>
+          </div>
+          <div class="menu__panel" data-panel="bebidas" role="tabpanel" hidden>
+            <div class="menu__grid">
+              <div class="dish"><div><h3>Grimbergen</h3><small>Cervexa</small></div><span>3,50 €</span></div>
+              <div class="dish"><div><h3>Voll Damm</h3><small>Cervexa</small></div><span>2,90 €</span></div>
+              <div class="dish"><div><h3>Franziskaner</h3><small>Cervexa</small></div><span>3,50 €</span></div>
+              <div class="dish"><div><h3>Leffe</h3><small>Cervexa</small></div><span>3,50 €</span></div>
+              <div class="dish"><div><h3>Guinness</h3><small>Cervexa</small></div><span>4,45 €</span></div>
+              <div class="dish"><div><h3>Chimay (azul – vermella)</h3><small>Cervexa</small></div><span>4,50 €</span></div>
+              <div class="dish"><div><h3>Timmermans (pexego e amorodo)</h3><small>Cervexa</small></div><span>3,70 €</span></div>
+              <div class="dish"><div><h3>Judas</h3><small>Cervexa</small></div><span>4,30 €</span></div>
+              <div class="dish"><div><h3>Daikir&#237; sabores</h3><small>C&#243;ctel</small></div><span>4,70 €</span></div>
+              <div class="dish"><div><h3>Ram&#243;n Bilbao / Azpilicueta</h3><small>Vi&#241;o</small></div><span>17,00 €</span></div>
+              <div class="dish"><div><h3>Grego Monaguillo / Galgueira</h3><small>Vi&#241;o</small></div><span>16,00 €</span></div>
+              <div class="dish"><div><h3>Marqu&#233;s de C&#225;ceres / Pago Capell&#225;ns / Casal de Arm&#225;n / Pazo Bai&#243;n</h3><small>Vi&#241;o</small></div><span>20,00 €</span></div>
+              <div class="dish"><div><h3>Pesquera</h3><small>Vi&#241;o</small></div><span>25,00 €</span></div>
+              <div class="dish"><div><h3>Abad&#237;a Retuerta</h3><small>Vi&#241;o</small></div><span>28,00 €</span></div>
+              <div class="dish"><div><h3>Pago de Carrovejas</h3><small>Vi&#241;o</small></div><span>42,00 €</span></div>
+              <div class="dish"><div><h3>Chocolates</h3></div><span>3,20 €</span></div>
+              <div class="dish"><div><h3>T&#233;s e infusi&#243;ns</h3></div><span>2,00 €</span></div>
+            </div>
+          </div>
+        </div>
+<p class="menu__note reveal">Carta resumida con todos os prezos actualizados. Podes consultar a carta completa e os alérxenos na <a href="https://cervexeriaeureka.com/primeiros-pratos/" target="_blank" rel="noopener">web orixinal ↗</a>.</p>
+      </div>
+    </section>
+
+
+    <!-- EUREKAPARK -->
+    <section class="park-section" id="eurekapark">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker kicker--light">04 / Para os máis pequenos</p>
+          <h2 class="display">Eureka<em>Park</em></h2>
+          <p class="lead">Un centro de ocio infantil duns <strong>200 m²</strong> para que os nenos non queiran saír… mentres os maiores disfrutan dun aperitivo tranquilos.</p>
+          <a class="btn btn--gold" href="#reservas" data-reserve-topic="festa">Reservar cumpreanos ou festa <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="park-section__gallery">
+          <figure class="reveal"><img src="assets/eureka-slider5.jpg" alt="Mural e mesas familiares de EurekaPark" loading="lazy"><figcaption>Mural e mesas familiares</figcaption></figure>
+          <figure class="reveal" data-delay="1"><img src="assets/EurekaPark-instalacions.jpg" alt="Parque de bolas de EurekaPark" loading="lazy"><figcaption>Parque de bolas e xogos</figcaption></figure>
+          <figure class="reveal" data-delay="2"><img src="assets/eureka-entretenimiento-5-scaled.jpg" alt="Mural de personaxes de EurekaPark" loading="lazy"><figcaption>O mundo de EurekaPark</figcaption></figure>
+        </div>
+        <ul class="park__tags reveal">
+          <li>Festas de cumpreanos</li><li>Karaoke</li><li>Maquillaxe</li><li>Merendas</li><li>+200 m² de xogo</li><li>Tel. 986 18 02 07</li>
+        </ul>
+      </div>
+    </section>
+    <!-- RESERVAS -->
+    <section class="reserve" id="reservas">
+      <div class="wrap reserve__grid">
+        <div class="reserve__info reveal">
+          <p class="kicker">05 / Reservas</p>
+          <h2 class="display">Garda o teu<br><em>sitio</em></h2>
+          <p class="lead">Mesa para comer, tapas e cervexas ou unha festa en EurekaPark: escribenos por WhatsApp ou déixanos os datos e enviámoscho directamente.</p>
+          <div class="status" id="openStatus" aria-live="polite">
+            <span class="status__dot" aria-hidden="true"></span>
+            <span class="status__text">Aberto de luns a domingo desde as 07:00</span>
+          </div>
+          <div class="reserve__direct">
+            <a class="btn btn--green" href="https://wa.me/34618135887?text=Ola%20Cervexer%C3%ADa%20Eureka!%20Quero%20reservar%20mesa." target="_blank" rel="noopener">WhatsApp directo <span aria-hidden="true">↗</span></a>
+            <a class="reserve__phone" href="tel:+34886153123">886 15 31 23</a>
+          </div>
+          <p class="reserve__hint">16 mesas · 100 comensais · comidas por encargo · comida para levar</p>
+        </div>
+
+        <form class="reserve__form reveal" id="reserveForm" novalidate>
+          <h3>Reservar por WhatsApp</h3>
+          <p>Preencha os datos e abriremos WhatsApp coa túa reserva lista para enviar.</p>
+          <fieldset class="zones">
+            <legend>Escolle a zona onde queres sentar</legend>
+            <div class="zones__grid">
+              <button type="button" class="zone is-active" data-zone="terraza" aria-pressed="true">Terraza / entrada</button>
+              <button type="button" class="zone" data-zone="barra" aria-pressed="false">Barra e café</button>
+              <button type="button" class="zone" data-zone="salon" aria-pressed="false">Salón principal</button>
+              <button type="button" class="zone" data-zone="familia" aria-pressed="false">Xunto a EurekaPark</button>
+            </div>
+            <div class="zones__preview">
+              <img id="zoneImg" src="assets/eureka-entretenimiento-19-scaled.jpg" alt="Vista da terraza e entrada da Cervexería Eureka" loading="lazy">
+              <div>
+                <strong id="zoneTitle">Terraza / entrada</strong>
+                <p id="zoneDesc">Bancos e mesas á entrada, ao aire libre, baixo o letreiro da casa.</p>
+              </div>
+            </div>
+            <input type="hidden" name="zone" id="fZone" value="Terraza / entrada">
+          </fieldset>
+          <div class="form-row">
+            <label>Nome e apelidos<input type="text" name="name" id="fName" required autocomplete="name" placeholder="O teu nome"></label>
+            <label>Teléfono<input type="tel" name="phone" id="fPhone" required autocomplete="tel" placeholder="600 000 000"></label>
+          </div>
+          <div class="form-row">
+            <label>Data<input type="date" name="date" id="fDate" required></label>
+            <label>Hora<input type="time" name="time" id="fTime" required min="07:00" max="23:30"></label>
+          </div>
+          <div class="form-row">
+            <label>Persoas<input type="number" name="people" id="fPeople" required min="1" max="100" value="2"></label>
+            <label>Motivo
+              <select name="topic" id="fTopic">
+                <option value="mesa">Mesa / comida</option>
+                <option value="tapas">Tapas e cervexas</option>
+                <option value="festa">Cumpreanos / EurekaPark</option>
+                <option value="encargo">Comida por encargo</option>
+              </select>
+            </label>
+          </div>
+          <label>Notas (opcional)<textarea name="notes" id="fNotes" rows="2" placeholder="Algunha alerxia, cadeira de nenos, mesa ao aire libre…"></textarea></label>
+          <p class="form-error" id="formError" role="alert" hidden></p>
+          <button class="btn btn--green btn--full" type="submit">Enviar reserva por WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="form-alt">Prefires email? <a href="mailto:p.eureka@live.com?subject=Reserva%20Cervexer%C3%ADa%20Eureka">p.eureka@live.com</a></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ONDE ESTAMOS -->
+    <section class="location" id="onde-estamos">
+      <div class="wrap location__grid">
+        <div class="location__info reveal">
+          <p class="kicker">06 / Onde estamos</p>
+          <h2 class="display">Pasa pola<em>Estrada</em></h2>
+          <address>
+            <strong>Cervexería Eureka</strong><br>
+            Avenida de Benito Vigo nº 10<br>
+            36680 A Estrada, Pontevedra
+          </address>
+          <dl class="location__list">
+            <div><dt>Horario</dt><dd>Luns a domingo · 07:00 a peche</dd></div>
+            <div><dt>Teléfonos</dt><dd><a href="tel:+34886153123">886 15 31 23</a> · <a href="tel:+34618135887">618 13 58 87</a></dd></div>
+            <div><dt>EurekaPark</dt><dd><a href="tel:+34986180207">986 18 02 07</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:p.eureka@live.com">p.eureka@live.com</a></dd></div>
+          </dl>
+          <a class="btn btn--gold" href="https://www.google.com/maps/search/?api=1&query=Cervexer%C3%ADa+Eureka%2C+Avenida+de+Benito+Vigo+10%2C+A+Estrada" target="_blank" rel="noopener">Abrir en Google Maps <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="location__map reveal" data-delay="1">
+          <iframe title="Mapa da Cervexería Eureka en A Estrada" loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-8.5020%2C42.6835%2C-8.4870%2C42.6930&layer=mapnik&marker=42.6880955%2C-8.4949448"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <img class="footer__logo" src="assets/cervexeria-eureka.png" alt="Cervexería Eureka" loading="lazy" width="140" height="58">
+        <p>O mellor sitio para tomar unha boa cervexa en A Estrada e… agora con EurekaPark.</p>
+      </div>
+      <div>
+        <h3>Explora</h3>
+        <a href="#a-cervexaria">A cervexaría</a>
+        <a href="#a-carta">A carta</a>
+        <a href="#eurekapark">EurekaPark</a>
+        <a href="#reservas">Reservas</a>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <a href="tel:+34886153123">886 15 31 23</a>
+        <a href="tel:+34618135887">618 13 58 87</a>
+        <a href="mailto:p.eureka@live.com">p.eureka@live.com</a>
+        <span>Avda. Benito Vigo nº 10 · 36680 A Estrada</span>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <a href="https://www.facebook.com/cervexeriaeureka" target="_blank" rel="noopener">Facebook ↗</a>
+        <a href="https://www.instagram.com/eurekapark/" target="_blank" rel="noopener">Instagram · EurekaPark ↗</a>
+      </div>
+    </div>
+    <div class="wrap footer__bottom">
+      <span>© 2026 Cervexería Eureka · A Estrada</span>
+      <span>Feito con cariño para o noso pobo 🍺</span>
+    </div>
+  </footer>
+
+  <!-- Aviso de cookies discreto, en galego -->
+  <aside class="cookies" id="cookies" hidden aria-label="Aviso de cookies">
+    <p>Usamos cookies para que esta web funcione ben. <a href="https://cervexeriaeureka.com/politica-de-cookies/" target="_blank" rel="noopener">Máis info</a></p>
+    <div>
+      <button type="button" id="cookieAccept">Aceptar</button>
+      <button type="button" id="cookieReject" class="cookies__reject">Só esenciais</button>
+    </div>
+  </aside>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
